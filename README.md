@@ -19,7 +19,8 @@ git clone https://github.com/eddiem3/Autolidar-VIP-GA-Tech-Labs.git
 ```
 Now you’ll have:
 ```
-~/ros2_ws/src/tb3-move-square/
+~/ros2_ws/src/autolidar-vip-ga-tech-onboarding
+/
 ■■■ move_square.py
 ■■■ odom_to_csv.py
 ```
@@ -41,8 +42,10 @@ This will generate:
 ```
 4. Move the provided `.py` files into the package folder:
 ```
-mv ~/ros2_ws/src/tb3-move-square/move_square.py ~/ros2_ws/src/tb3_control/tb3_control/
-mv ~/ros2_ws/src/tb3-move-square/odom_to_csv.py ~/ros2_ws/src/tb3_control/tb3_control/
+mv ~/ros2_ws/src/autolidar-vip-ga-tech-onboarding
+/move_square.py ~/ros2_ws/src/tb3_control/tb3_control/
+mv ~/ros2_ws/src/autolidar-vip-ga-tech-onboarding
+/odom_to_csv.py ~/ros2_ws/src/tb3_control/tb3_control/
 ```
 Now the structure looks like:
 ```
