@@ -167,5 +167,4 @@ Deliverables
 2. Write your own shape node (screenshot + code snippet)
 3. Record and inspect rosbag (`ros2 bag info`)
 4. Plot velocity vs time from CSV
-5. Reflection paragraph
 ---
